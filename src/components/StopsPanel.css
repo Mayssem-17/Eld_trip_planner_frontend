@@ -1,0 +1,27 @@
+.stops-panel {
+  padding: 1rem;
+}
+
+.stops-panel h2 {
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+.stop-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid #eee;
+}
+
+.stop-item .status {
+  font-weight: 500;
+  color: #ff3d00;
+}
+
+.stop-item .time {
+  font-size: 0.9rem;
+  color: #555;
+}

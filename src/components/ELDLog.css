@@ -1,0 +1,59 @@
+/* Container for all logs */
+.log-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  width: 100%;
+}
+
+/* Each daily log card */
+.log-day {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.log-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+  color: #111827;
+}
+
+/* SVG container */
+.log-day svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  background: #fff;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+}
+
+/* Ensure text is sharp and legible */
+.log-day text {
+  font-family: "Segoe UI", Roboto, sans-serif;
+  fill: #111827;
+  user-select: none;
+}
+
+/* Hour labels */
+.log-day text[font-size="14"] {
+  fill: #374151;
+}
+
+/* Remarks styling */
+.log-day .remarks-label {
+  font-size: 14px;
+  font-weight: 500;
+  fill: #1f2937;
+}
+
+/* Rotate remarks to avoid overlap */
+.log-day text[transform] {
+  font-size: 13px;
+  fill: #2563eb;
+  font-weight: 600;
+}
